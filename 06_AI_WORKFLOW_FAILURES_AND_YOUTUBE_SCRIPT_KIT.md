@@ -59,6 +59,10 @@
 | **안드로이드 성능** | 갤럭시 S23 Ultra 10분 부하 후 **`34.75 FPS → 53.28 FPS`**, 600초 평균 **`57.77 FPS`**, 39회 전투 반복 후 노드 `4,899→4,899`·GPU `1393.43→1393.43 MiB` 누수 0 | `ANDROID_0172b_DEVICE`, `ANDROID_0172h_OPT` |
 | **자동화 역설** | UI 자동 검사 **1,363,848건 실패 0** 통과 직후 사람 플레이 1분 만에 발견: PC 전투 **600프레임 중 174~277프레임 투명 소멸**, 좌우 오반전 임프 **154회** → 수정 후 **0회** | `V140_STAGE6F_GUI_FINDINGS_FIX` |
 | **경량화 & 밸런스** | `unit_visual_profiles.json` **`24.78 MB → 1.03 MB`(-95.8%)** / 쉬움 후반 적이 보통보다 **78% 더 단단하던 역전 버그** 수정 / 길목+함정+권능 활용 시 DAY 23 **`81.0s → 27.2s`(-66%)**, 공병 시설 무력화 **`2.00회 → 0.00회`** | `V141_MONSTER_ATTACHMENT_PLAN`, `V150_STAGE7_BALANCE`, `V152_BALANCE_TUNING` |
+| **모바일 (1.5.5)** | 그림 **1,105장** 재압축, 그래픽 메모리 **추정** `4,269.02MB → 864.76MB`(-79.7%, 실기기 측정값 아님) | `V155_MOBILE_PERF` |
+| **2.0.0 규모** | `2026-12-17` ~ `12-22`, 파일 **519개**·**32,910줄** 추가, 왕관·합동기 각 **6종**, 이야기 **29편**, 결말 총 **29가지** | `879c2cc2`, `V200_RELEASE` |
+| **2.0.0 검사** | 자동 원정 **245전 245승**, 결전 평균 **120.37초**, 전체 재검수 **243회** | `V200_FULL_QA` |
+| **왕관 재조정** | 두둠 `-0.72% → 15.88%`, 루미 `9.57% → 34.01%` (정해진 배치에서 비교) | `V200_CROWN_BALANCE` |
 
 ---
 
@@ -72,6 +76,9 @@
 | **"이게 무슨 승급이야! 167장 갈아엎은 결과"** | [`v140_promotion_scene.jpg`](screenshots/v140_promotion_scene.jpg) + [`v140_promotion_choice.jpg`](screenshots/v140_promotion_choice.jpg) |
 | **"쉬움 모드가 보통보다 78% 더 어려웠던 이유"** | [`v152_02_telegraph_counter.jpg`](screenshots/v152_02_telegraph_counter.jpg) + [`ending_two_floors_one_throne.png`](linked-images/ending_two_floors_one_throne.png) |
 | **"출시 직전 드롭다운 먹통! 스팀·구글·스토브 동시 출격"** | [`v153_battle_fixed_hp_pc.jpg`](screenshots/v153_battle_fixed_hp_pc.jpg) + [`v153_android_touch_dropdown.jpg`](screenshots/v153_android_touch_dropdown.jpg) |
+| **"여기서 나가 보세요"** | [`v155_roster_before.jpg`](screenshots/v155_roster_before.jpg) + [`v155_roster_after.jpg`](screenshots/v155_roster_after.jpg) |
+| **"왕관을 씌웠더니 더 느려졌다"** | [`v200_six_crowns.jpg`](screenshots/v200_six_crowns.jpg) + [`v200_dudum_compare.jpg`](screenshots/v200_dudum_compare.jpg) |
+| **"셋째 밤, 누구를 도울까?"** | [`v200_week_board.jpg`](screenshots/v200_week_board.jpg) + [`v200_final_eve.jpg`](screenshots/v200_final_eve.jpg) |
 
 ---
 

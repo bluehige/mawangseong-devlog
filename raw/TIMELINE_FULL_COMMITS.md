@@ -1,6 +1,6 @@
 # 전체 개발 타임라인·일별 커밋·PR·태그 원장 (`TIMELINE_FULL_COMMITS`)
 
-> **데이터 범위**: `2026-07-01` ~ `2026-12-07` · 총 **73일** 활성 개발 · 총 **1227커밋** (`main` 기준) · 병합 PR **109건** · 릴리스 태그 **22개**.
+> **데이터 범위**: `2026-07-01` ~ `2026-12-22` · 총 **78일** 활성 개발 · 총 **1244커밋** (`2026-12-07`까지는 `main`, 이후는 `codex/v155`·`codex/v200-alliance-week` 포함) · 병합 PR **110건** · 릴리스 태그 **22개**.
 > 유튜브 타임라인 자막, 쓰레드 '개발 N일차' 시리즈, 인스타 월별 회고 카드 제작을 위해 `git log`와 GitHub PR API에서 직접 추출한 100% 원자료입니다.
 
 ## 1. 월별 개발 밀도 요약
@@ -12,7 +12,7 @@
 | 2026-09 | 8일 | 151 | 71커밋 (`2026-09-13`) |
 | 2026-10 | 21일 | 483 | 73커밋 (`2026-10-21`) |
 | 2026-11 | 15일 | 193 | 101커밋 (`2026-11-11`) |
-| 2026-12 | 3일 | 17 | 11커밋 (`2026-12-05`) |
+| 2026-12 | 8일 | 34 | 11커밋 (`2026-12-05`) |
 
 ## 2. 역대 최고 몰입일 TOP 10 (일일 커밋 수 기준)
 
@@ -56,7 +56,7 @@
 | `v1.5.2` | 2026-12-05 | `b9b7dc40` | Release v1.5.2 (launch polish) |
 | `v1.5.3` | 2026-12-05 | `2838e763` | Release v1.5.3 (10503) |
 
-## 4. 전체 활성일 일별 커밋 마스터 로그 (Day 1 ~ Day 73)
+## 4. 전체 활성일 일별 커밋 마스터 로그 (Day 1 ~ Day 78)
 
 > 각 날짜별로 첫 커밋·중간 주요 마일스톤·마지막 커밋을 원문 커밋 해시와 함께 모두 수록합니다. (일일 15커밋 이하인 날은 **전량 수록**, 16커밋 이상인 초고밀도 날은 핵심 대표 14개 + 전량 카운트 표기)
 
@@ -805,7 +805,36 @@
 - `06d683b0` docs(handoff): record v1.5.3 YouTube devlog archive and policy verification
 - `3301b460` Merge pull request #112 from bluehige/codex/v153-devlog-archive
 
-## 5. GitHub 병합 PR 전체 목록 (#1 ~ #112)
+### Day 74 — 2026-12-08 (4커밋)
+- `21eed180` Add granular multi-channel devlog raw source archive and JSON database
+- `ce32f6d3` Merge pull request #113 from bluehige/codex/v153-devlog-raw-archive
+- `dda2fcfc` v1.5.4: Overhaul mobile UI scale/tactility and add Blue Hige Studio boot splash
+- `eba3cabb` docs: Record v1.5.4 session handoff and verification results
+
+### Day 75 — 2026-12-16 (1커밋)
+- `fe325221` v1.5.5: Overhaul mobile VRAM/GPU performance and cache lifecycle
+
+### Day 76 — 2026-12-18 (5커밋)
+- `b4ee88a0` Fix roster controls, map deployments and campaign navigation on PC and Android
+- `e9eca847` Enable Android vibration for existing touch feedback
+- `97fd5326` Document 1.5.5 roster hotfix packages and Android validation
+- `82162d55` Record verified Steam 27501735 and saved Play 10505 uploads
+- `d6f208a7` Verify Steam default 27501735 and Play review request
+
+### Day 77 — 2026-12-21 (3커밋)
+- `879c2cc2` Release 2.0.0 Seven Nights for Windows and Android
+- `dd6a8252` Document 2.0.0 plans, campaign verification and release evidence
+- `74906bd4` Record Play release note draft and pending store transfers
+
+> 2.0.0은 `12-17`부터 날마다 개발했지만 중간 커밋 없이 작업하다가 `12-21`에 한 번에 커밋했습니다. 그래서 `12-17`, `12-19`, `12-20`은 커밋 수로는 보이지 않습니다. 날짜별 작업은 [08장](../08_V200_SEVEN_NIGHTS.md)에 있습니다.
+
+### Day 78 — 2026-12-22 (4커밋)
+- `54036fd3` Correct handoff: Steam 2.0.0 build 27562355 is uploaded
+- `b6d39aba` Record public devlog and private source rule
+- `63c4ee07` Record Steam 2.0.0 live state
+- `6fb8f8eb` Record Steam news and Play review submission
+
+## 5. GitHub 병합 PR 전체 목록 (#1 ~ #113)
 
 | PR # | 병합일 | 브랜치 | 제목 |
 |---:|---|---|---|
@@ -918,3 +947,4 @@
 | #110 | 2026-10-20 | `` | Release v1.3.0 |
 | #111 | 2026-10-20 | `` | Restore v1.3.0 provenance for PR #110 |
 | #112 | 2026-12-07 | `codex/v153-devlog-sync` | Sync v1.5.3 and add YouTube devlog archive |
+| #113 | 2026-12-08 | `codex/v153-devlog-raw-archive` | Add granular multi-channel devlog raw source archive and JSON database |

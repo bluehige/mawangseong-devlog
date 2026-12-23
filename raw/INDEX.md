@@ -1,6 +1,6 @@
 # 마왕성 개발기 원본 자료 창고 (`docs/devlog/raw/`)
 
-> **목적**: 이 폴더는 유튜브(YouTube)뿐 아니라 **쓰레드(Threads)·인스타그램(Instagram) 카드뉴스/릴스** 등 어떤 포맷으로든 쉽게 재가공할 수 있도록, 5개월(`2026-07-01` ~ `2026-12-07`, 73활성일 · 1,227+커밋 · 112 PR · 4대 플랫폼)의 **1차 원문·수치·발언·버그·비포/애프터 스크린샷**을 압축 없이 보존한 마스터 원본 창고입니다.
+> **목적**: 이 폴더는 유튜브(YouTube)뿐 아니라 **쓰레드(Threads)·인스타그램(Instagram) 카드뉴스/릴스** 등 어떤 포맷으로든 쉽게 재가공할 수 있도록, 6개월(`2026-07-01` ~ `2026-12-22`, 78활성일 · 1,244커밋 · 113 PR · 4대 플랫폼)의 **1차 원문·수치·발언·버그·비포/애프터 스크린샷**을 압축 없이 보존한 마스터 원본 창고입니다.
 
 ---
 
@@ -8,15 +8,15 @@
 
 | 파일 | 분량·성격 | 핵심 내용 | 가장 잘 맞는 채널 |
 |---|---|---|---|
-| [TIMELINE_FULL_COMMITS.md](TIMELINE_FULL_COMMITS.md) | **전체 연표 원장** | 73 활성 개발일 · 1,227+커밋 일별 로그, 월별 밀도, 최다 커밋일 TOP 10(`11/11` 101커밋!), 전체 릴리스 태그, PR #1~#112 전수 목록 | 유튜브 타임라인 · 쓰레드 "개발 N일차" |
+| [TIMELINE_FULL_COMMITS.md](TIMELINE_FULL_COMMITS.md) | **전체 연표 원장** | 78 활성 개발일 · 1,244커밋 일별 로그, 월별 밀도, 최다 커밋일 TOP 10(`11/11` 101커밋!), 전체 릴리스 태그, PR #1~#113 전수 목록 | 유튜브 타임라인 · 쓰레드 "개발 N일차" |
 | [FEEDBACK_AND_QUOTES_RAW.md](FEEDBACK_AND_QUOTES_RAW.md) | **실제 발언·피드백 29선** | `"이게 무슨 승급이야"`, `"1.4.0에서만 고쳐"`, `"자원 압박으로 복원"` 등 실제 개발자/플레이어 발언 → 조치 → 수치 결과 + SNS 한 줄 컷 팩 | 쓰레드 1줄 훅 · 인스타 인용 카드 |
 | [DIALOGUE_COMEDY_SAMPLES_RAW.md](DIALOGUE_COMEDY_SAMPLES_RAW.md) | **코미디 대사 원문집** | v1.3.1 파일럿 **한국어 20줄(원문→1차→A→B + 개그 해설)** + 영어 B 5줄 + 간체 B 5줄 전량 원문 + 실물 명대사 3선 | 인스타 Before/After 캐러셀 · 쓰레드 |
 | [ART_AND_UI_EVOLUTION_RAW.md](ART_AND_UI_EVOLUTION_RAW.md) | **아트·UI 7세대 변천사** | 2026-07-02 Day 2 와이어프레임 → 2층 수비 → Color B 432장 기각 → 57유닛 3면도 → 50,754노드 폰트 → 4종 아이콘 → 32승급 전체 표 → UI 5단계 타이포 → E18 2F→1F 교체 | 인스타 비포/애프터 · 유튜브 타임랩스 |
-| [BUGS_AND_FAILURES_RAW.md](BUGS_AND_FAILURES_RAW.md) | **28대 버그·삽질 대백과** | `BUG-01`(웹 한글 전멸)부터 `BUG-28`(`GH013`·Android 드롭다운)까지 `발단 → 실패 시도 → 근본 원인 → 수치 증거 → 해결 → 교훈` 전수 해부 | 쓰레드 썰 · 유튜브 "삽질 TOP 10" |
-| [BALANCE_AND_DATA_EXPERIMENTS_RAW.md](BALANCE_AND_DATA_EXPERIMENTS_RAW.md) | **밸런스·성능 실측 수치집** | x3 배속, 교전률 `0→83.3%`, RTX 3060 Ti `144.37 FPS`, S23 Ultra AAB 용량, v1.4.0 `0190a~g`·`0192a~b` 7차 실험표 & 나비효과, v1.5.0 쉬움 78% 역전 버그, v1.5.2 Arm B A/B 실측 | 유튜브 그래프 · 인스타 인포그래픽 |
-| [PLATFORM_RELEASE_SAGA_RAW.md](PLATFORM_RELEASE_SAGA_RAW.md) | **4대 플랫폼 출시 연대기** | Web Demo(179 MiB LFS), Steam(App `5267750`, 7줄 P1, SC 자형 1,800자), Google Play(NDK 29/DPAPI/`BundletoolEnv.java`/Alpha 54명/프로덕션), STOVE(빌드 `55629` DRM) | 유튜브 플랫폼 비교 · 쓰레드 출시 팁 |
+| [BUGS_AND_FAILURES_RAW.md](BUGS_AND_FAILURES_RAW.md) | **36대 버그·삽질 대백과** | `BUG-01`(웹 한글 전멸)부터 `BUG-36`(Android 영어 잘림)까지 `발단 → 실패 시도 → 근본 원인 → 수치 증거 → 해결 → 교훈` 전수 해부 | 쓰레드 썰 · 유튜브 "삽질 TOP 10" |
+| [BALANCE_AND_DATA_EXPERIMENTS_RAW.md](BALANCE_AND_DATA_EXPERIMENTS_RAW.md) | **밸런스·성능 실측 수치집** | x3 배속, 교전률 `0→83.3%`, RTX 3060 Ti `144.37 FPS`, S23 Ultra AAB 용량, v1.4.0 `0190a~g`·`0192a~b` 7차 실험표 & 나비효과, v1.5.0 쉬움 78% 역전 버그, v1.5.2 Arm B A/B 실측, v2.0.0 왕관 비교와 자동 원정 245전 | 유튜브 그래프 · 인스타 인포그래픽 |
+| [PLATFORM_RELEASE_SAGA_RAW.md](PLATFORM_RELEASE_SAGA_RAW.md) | **4대 플랫폼 출시 연대기** | Web Demo(179 MiB LFS), Steam(App `5267750`, 7줄 P1, SC 자형 1,800자), Google Play(NDK 29/DPAPI/`BundletoolEnv.java`/Alpha 54명/프로덕션), STOVE(빌드 `55629` DRM), v2.0.0 공개 기록 | 유튜브 플랫폼 비교 · 쓰레드 출시 팁 |
 | [AI_MULTI_AGENT_OPS_RAW.md](AI_MULTI_AGENT_OPS_RAW.md) | **멀티 AI 실전 운영기** | Claude 헤드 × Codex `_orchestra` × Antigravity × `.game-wiki` 실전 분업, AI 사고 6건(거짓 PASS·11~16h 슬립·문자 그대로 함정·헤드 `0190g` 자책골), 로컬 인계 29커밋 최초 공개 | 쓰레드 AI 개발기 · 유튜브 핫토픽 |
-| [STORY_CARDS_DATABASE.json](STORY_CARDS_DATABASE.json) | **구조화 콘텐츠 DB (32카드)** | 32개 독립 에피소드를 `id / date / category / channels / hook / facts / metrics / quotes / screenshots / source_docs` JSON으로 정리 (AI/스크립트 자동 가공용) | 쓰레드·인스타·유튜브 대량 가공 |
+| [STORY_CARDS_DATABASE.json](STORY_CARDS_DATABASE.json) | **구조화 콘텐츠 DB (40카드)** | 40개 독립 에피소드를 `id / date / category / channels / hook / facts / metrics / quotes / screenshots / source_docs` JSON으로 정리 (AI/스크립트 자동 가공용) | 쓰레드·인스타·유튜브 대량 가공 |
 
 ---
 
@@ -30,6 +30,8 @@
 5. **디펜스 게임에서 적들이 몬스터 코앞을 무시하고 산책한 이유 (교전률 0.0%)** → [BUGS #12](BUGS_AND_FAILURES_RAW.md#bug-12-교전률-00-사건-몬스터-코앞을-무시하고-왕좌로-직행한-적군-2026-10-19--v130)
 6. **도둑 1명이 200초 동안 188번 왕복 춤을 추며 전투를 안 끝내주던 이유** → [BUGS #22](BUGS_AND_FAILURES_RAW.md#bug-22-day-16-도둑-188회-왕복-무한루프--80px-교전-반경과-우회-도로의-늪-2026-11-13--v140-0190d)
 7. **쉬움 난이도 적이 보통보다 78% 더 단단해진 황당한 이유 (`0.600 vs 0.3375`)** → [BUGS #27](BUGS_AND_FAILURES_RAW.md#bug-27-쉬움easy-적이-보통normal보다-78-더-단단하던-후반-체력-역전-버그-2026-11-29--v150)
+8. **왕관을 씌웠더니 더 느려진 해골 악장** → [BUGS #35](BUGS_AND_FAILURES_RAW.md) + [비교 화면](../screenshots/v200_dudum_compare.jpg)
+9. **나가는 버튼이 사라진 화면** → [BUGS #30](BUGS_AND_FAILURES_RAW.md) + [고장 난 화면](../screenshots/v155_roster_before.jpg)
 
 ### 인스타그램 (Instagram) — 카드뉴스 · 비포/애프터 캐러셀 · 투표형 게시물
 1. **캐러셀 1: 5개월 그래픽 변천사** — [Day 2 와이어프레임](screenshots/day02_prototype_2026-07-02_web_fontfix.jpg) → [2층 구버전](../linked-images/117_multifloor_valid.jpg) → [v1.3.0 1층](../screenshots/v130_01_free_placement.jpg) → [v1.5.2 장식/함정](screenshots/v152_management_filter_traps.jpg) → [v1.5.3 전투](../screenshots/v153_battle_fixed_hp_pc.jpg)
@@ -39,13 +41,13 @@
 5. **비포/애프터 2장 컷: 2층 계단 엔딩 → 1층 대홀 엔딩 리메이크** — [구 E18](../linked-images/ending_two_floors_one_throne_legacy_v141.png) vs [신 E18](../linked-images/ending_two_floors_one_throne.png)
 
 ### 유튜브 (YouTube) — 롱폼 개발기 · 쇼츠
-- 요약 챕터 가이드([`docs/devlog/README.md`](../README.md) 및 `01~06`편)로 큰 줄기를 잡고, 본 `raw/` 문서의 **정확한 날짜·커밋 수·수치 표·실제 발언·실물 캡처**를 자막과 인서트 자료로 결합해 사용하세요.
+- 요약 챕터 가이드([`docs/devlog/README.md`](../README.md) 및 `01~08`편)로 큰 줄기를 잡고, 본 `raw/` 문서의 **정확한 날짜·커밋 수·수치 표·실제 발언·실물 캡처**를 자막과 인서트 자료로 결합해 사용하세요.
 
 ---
 
 ## 3. 본 폴더 신규 추가 원본 스크린샷 17종 카탈로그 (`raw/screenshots/`)
 
-> 기존 [`docs/devlog/screenshots/`](../screenshots/) 34종과 **단 1장도 중복되지 않는** 추가 역사·상세 화면 17종입니다.
+> 기존 [`docs/devlog/screenshots/`](../screenshots/)의 1.5.3까지 화면 34종과 **단 1장도 중복되지 않는** 추가 역사·상세 화면 17종입니다.
 
 | 파일명 | 시점 / 버전 | 화면 설명 |
 |---|---|---|
